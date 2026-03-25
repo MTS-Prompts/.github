@@ -27,4 +27,4 @@ Structured AI prompt systems, reusable workflows, and practical prompt libraries
 ChatGPT, Claude, Gemini, Perplexity, Midjourney, GitHub, Notion
 
 ## Mission
-MTS Prompts is built around one idea: prompts should be organized, testable, reusable, and useful beyond a single chat session.
+MTS Prompts builds structured AI prompt systems, reusable workflows, and practical prompt libraries for repeatable results.
